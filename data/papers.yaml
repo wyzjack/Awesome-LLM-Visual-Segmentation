@@ -1,0 +1,669 @@
+# Source of truth for the paper lists. Edit this file, then run: python scripts/build.py
+methods:
+- id: reasoning
+  title: Reasoning Segmentation
+  section: 5
+  color: '#4F46E5'
+  blurb: The query is implicit ("what would keep me dry?"), so the model has to infer the target before it can segment
+    it.
+  papers:
+  - name: LISA
+    title: 'LISA: Reasoning Segmentation via Large Language Model'
+    authors: &id001 [Xin Lai, Zhuotao Tian, Yukang Chen, Yanwei Li, Yuhui Yuan, Shu Liu, Jiaya Jia]
+    venue: CVPR
+    year: 2024
+    arxiv: '2308.00692'
+    code: https://github.com/dvlab-research/LISA
+    summary: Defines reasoning segmentation. Adds a `<SEG>` token to the LMM vocabulary and decodes its embedding
+      into a mask; introduces ReasonSeg.
+  - name: LISA++
+    title: 'LISA++: An Improved Baseline for Reasoning Segmentation with Large Language Model'
+    authors: [Senqiao Yang, Tianyuan Qu, Xin Lai, Zhuotao Tian, Bohao Peng, Shu Liu, Jiaya Jia]
+    venue: arXiv
+    year: 2023
+    arxiv: '2312.17240'
+    summary: Adds instance segmentation and segmentation-in-dialogue to LISA through new instruction data, with
+      the architecture unchanged.
+  - name: SESAME
+    title: 'See, Say, and Segment: Teaching LMMs to Overcome False Premises'
+    authors: [Tsung-Han Wu, Giscard Biamby, David Chan, Lisa Dunlap, Ritwik Gupta, Xudong Wang, Joseph E. Gonzalez,
+      Trevor Darrell]
+    venue: CVPR
+    year: 2024
+    arxiv: '2312.08366'
+    code: https://github.com/see-say-segment/sesame
+    summary: Teaches the model to say when the queried object is absent and correct the false premise before segmenting.
+  - name: CoReS
+    title: 'CoReS: Orchestrating the Dance of Reasoning and Segmentation'
+    authors: [Xiaoyi Bao, Siyang Sun, Shuailei Ma, Kecheng Zheng, Yuxin Guo, Guosheng Zhao, Yun Zheng, Xingang Wang]
+    venue: ECCV
+    year: 2024
+    arxiv: '2404.05673'
+    code: https://github.com/baoxiaoyi/CoReS
+    summary: A dual chain of reasoning and segmenting that narrows from a coarse location to the final object.
+  - name: READ
+    title: 'Reasoning to Attend: Try to Understand How <SEG> Token Works'
+    authors: [Rui Qian, Xin Yin, Dejing Dou]
+    venue: CVPR
+    year: 2025
+    arxiv: '2412.17741'
+    code: https://github.com/rui-qian/READ
+    summary: Shows that `<SEG>` mostly encodes image-text semantic similarity, then turns that similarity map into
+      point prompts.
+  - name: POPEN
+    title: 'POPEN: Preference-Based Optimization and Ensemble for LVLM-Based Reasoning Segmentation'
+    authors: [Lanyun Zhu, Tianrun Chen, Qianxiong Xu, Xuanyi Liu, Deyi Ji, Haiyang Wu, De Wen Soh, Jun Liu]
+    venue: CVPR
+    year: 2025
+    arxiv: '2504.00640'
+    summary: Preference-based optimization of the LMM, plus a preference-weighted ensemble at inference, to improve
+      masks and cut hallucination.
+  - name: Seg-Zero
+    title: 'Seg-Zero: Reasoning-Chain Guided Segmentation via Cognitive Reinforcement'
+    authors: [Yuqi Liu, Bohao Peng, Zhisheng Zhong, Zihao Yue, Fanbin Lu, Bei Yu, Jiaya Jia]
+    venue: arXiv
+    year: 2025
+    arxiv: '2503.06520'
+    code: https://github.com/dvlab-research/Seg-Zero
+    summary: Decouples a reasoning model from a frozen segmenter and trains with reinforcement learning only, without
+      reasoning annotations.
+  - name: VisionReasoner
+    title: 'VisionReasoner: Unified Reasoning-Integrated Visual Perception via Reinforcement Learning'
+    authors: [Yuqi Liu, Tianyuan Qu, Zhisheng Zhong, Bohao Peng, Shu Liu, Bei Yu, Jiaya Jia]
+    venue: ICLR
+    year: 2026
+    arxiv: '2505.12081'
+    code: https://github.com/dvlab-research/VisionReasoner
+    summary: One RL-trained model with shared rewards for detection, segmentation and counting.
+- id: grounding
+  title: Pixel Grounding & Referring Expression Segmentation
+  section: 6
+  color: '#0D9488'
+  blurb: The text describes the target explicitly, and the challenge is tying each phrase to the right pixels.
+  papers:
+  - name: GRES
+    title: 'GRES: Generalized Referring Expression Segmentation'
+    authors: [Chang Liu, Henghui Ding, Xudong Jiang]
+    venue: CVPR
+    year: 2023
+    arxiv: '2306.00968'
+    code: https://github.com/henghuiding/ReLA
+    summary: Generalizes RES to expressions with many targets or none; contributes gRefCOCO and the ReLA baseline.
+  - name: RISCLIP
+    title: Extending CLIP's Image-Text Alignment to Referring Image Segmentation
+    authors: [Seoyeon Kim, Minguk Kang, Dongwon Kim, Jaesik Park, Suha Kwak]
+    venue: NAACL
+    year: 2024
+    arxiv: '2306.08498'
+    summary: Extends CLIP's image-text alignment to referring image segmentation with light added modules.
+  - name: TAS
+    title: Text Augmented Spatial-aware Zero-shot Referring Image Segmentation
+    authors: [Yucheng Suo, Linchao Zhu, Yi Yang]
+    venue: Findings of EMNLP
+    year: 2023
+    arxiv: '2310.18049'
+    code: https://github.com/Suoych/TAS
+    summary: 'Training-free zero-shot RES: mask proposals, text-augmented matching scores and a spatial rectifier.'
+  - name: JMCELN
+    title: Referring Image Segmentation via Joint Mask Contextual Embedding Learning and Progressive Alignment Network
+    authors: [Ziling Huang, Shin'ichi Satoh]
+    venue: EMNLP
+    year: 2023
+    url: https://aclanthology.org/2023.emnlp-main.481/
+    repo_without_code: https://github.com/toyottttttt/referring-segmentation
+    summary: Learnable contextual embeddings and a progressive alignment network that reduce error propagation across
+      cascade stages.
+  - name: GLaMM
+    title: 'GLaMM: Pixel Grounding Large Multimodal Model'
+    authors: [Hanoona Rasheed, Muhammad Maaz, Sahal Shaji Mullappilly, Abdelrahman Shaker, Salman Khan, Hisham Cholakkal,
+      Rao M. Anwer, Erix Xing, Ming-Hsuan Yang, Fahad S. Khan]
+    venue: CVPR
+    year: 2024
+    arxiv: '2311.03356'
+    code: https://github.com/mbzuai-oryx/groundingLMM
+    summary: Generates natural-language responses interleaved with the matching object masks.
+  - name: PixelLM
+    title: 'PixelLM: Pixel Reasoning with Large Multimodal Model'
+    authors: [Zhongwei Ren, Zhicheng Huang, Yunchao Wei, Yao Zhao, Dongmei Fu, Jiashi Feng, Xiaojie Jin]
+    venue: CVPR
+    year: 2024
+    arxiv: '2312.02228'
+    code: https://github.com/MaverickRen/PixelLM
+    summary: A light pixel decoder and segmentation codebook that avoid a separate heavy segmenter; introduces the
+      multi-target MUSE benchmark.
+  - name: GROUNDHOG
+    title: 'GROUNDHOG: Grounding Large Language Models to Holistic Segmentation'
+    authors: [Yichi Zhang, Ziqiao Ma, Xiaofeng Gao, Suhaila Shakiah, Qiaozi Gao, Joyce Chai]
+    venue: CVPR
+    year: 2024
+    arxiv: '2402.16846'
+    project: https://groundhog-mllm.github.io/
+    summary: Grounds phrases by retrieving and merging entity masks instead of generating them from a token; curates
+      M3G2.
+  - name: PSALM
+    title: 'PSALM: Pixelwise SegmentAtion with Large Multi-Modal Model'
+    authors: [Zheng Zhang, Yeyao Ma, Enming Zhang, Xiang Bai]
+    venue: ECCV
+    year: 2024
+    arxiv: '2403.14598'
+    code: https://github.com/zamling/PSALM
+    summary: A mask decoder and flexible input schema that let one LMM handle many segmentation tasks.
+- id: open-vocabulary
+  title: Open-Vocabulary Segmentation
+  section: 7
+  color: '#D97706'
+  blurb: Segment categories never seen in training, usually by carrying CLIP-style image-text alignment down to
+    pixels.
+  papers:
+  - name: OVSeg
+    title: Open-Vocabulary Semantic Segmentation with Mask-adapted CLIP
+    authors: [Feng Liang, Bichen Wu, Xiaoliang Dai, Kunpeng Li, Yinan Zhao, Hang Zhang, Peizhao Zhang, Peter Vajda,
+      Diana Marculescu]
+    venue: CVPR
+    year: 2023
+    arxiv: '2210.04150'
+    code: https://github.com/facebookresearch/ov-seg
+    summary: Finetunes CLIP on masked regions, with mask prompt tuning, to fix its weakness on masked images.
+  - name: SegPrompt
+    title: 'SegPrompt: Boosting Open-world Segmentation via Category-level Prompt Learning'
+    authors: [Muzhi Zhu, Hengtao Li, Hao Chen, Chengxiang Fan, Weian Mao, Chenchen Jing, Yifan Liu, Chunhua Shen]
+    venue: ICCV
+    year: 2023
+    arxiv: '2308.06531'
+    code: https://github.com/aim-uofa/SegPrompt
+    summary: Uses category-level prompts during training to improve class-agnostic, open-world segmentation.
+  - name: RPN
+    title: Relationship Prompt Learning is Enough for Open-Vocabulary Semantic Segmentation
+    authors: [Jiahao Li, Yang Lu, Yuan Xie, Yanyun Qu]
+    venue: NeurIPS
+    year: 2024
+    url: https://openreview.net/forum?id=PKcCHncbzg
+    code: https://github.com/liblacklucy/RPN
+    summary: Relationship prompts make a VLM output segmentation directly, with about 3M trainable parameters.
+  - name: MFuser
+    title: 'Mamba as a Bridge: Where Vision Foundation Models Meet Vision Language Models for Domain-Generalized
+      Semantic Segmentation'
+    authors: [Xin Zhang, Robby T. Tan]
+    venue: CVPR
+    year: 2025
+    arxiv: '2504.03193'
+    code: https://github.com/devinxzhang/MFuser
+    summary: Mamba-based fusion of vision foundation models and VLMs for domain-generalized segmentation.
+  - name: SemiDAViL
+    title: 'SemiDAViL: Semi-supervised Domain Adaptation with Vision-Language Guidance for Semantic Segmentation'
+    authors: [Hritam Basak, Zhaozheng Yin]
+    venue: CVPR
+    year: 2025
+    arxiv: '2504.06389'
+    code: https://github.com/hritam-98/SemiDAViL
+    summary: Language-guided semi-supervised domain adaptation for semantic segmentation.
+- id: video
+  title: Video Segmentation with LLMs
+  section: 8
+  color: '#DB2777'
+  blurb: Language-guided masks that must also stay consistent over time.
+  papers:
+  - name: VISA
+    title: 'VISA: Reasoning Video Object Segmentation via Large Language Models'
+    authors: [Cilin Yan, Haochen Wang, Shilin Yan, Xiaolong Jiang, Yao Hu, Guoliang Kang, Weidi Xie, Efstratios
+        Gavves]
+    venue: ECCV
+    year: 2024
+    arxiv: '2407.11325'
+    code: https://github.com/cilinyan/VISA
+    summary: Extends reasoning segmentation to video and releases a benchmark of 35,074 instruction-mask sequence
+      pairs.
+  - name: ViLLa
+    title: 'ViLLa: Video Reasoning Segmentation with Large Language Model'
+    authors: [Rongkun Zheng, Lu Qi, Xi Chen, Yi Wang, Kun Wang, Yu Qiao, Hengshuang Zhao]
+    venue: ICCV
+    year: 2025
+    arxiv: '2407.14500'
+    repo_without_code: https://github.com/rkzheng99/ViLLa
+    summary: Context synthesis and hierarchical temporal synchronization for long, crowded or occluded videos; introduces
+      VideoReasonSeg.
+  - name: VideoLISA
+    title: 'One Token to Seg Them All: Language Instructed Reasoning Segmentation in Videos'
+    authors: [Zechen Bai, Tong He, Haiyang Mei, Pichao Wang, Ziteng Gao, Joya Chen, Lei Liu, Zheng Zhang, Mike Zheng
+        Shou]
+    venue: NeurIPS
+    year: 2024
+    arxiv: '2409.19603'
+    code: https://github.com/showlab/VideoLISA
+    summary: A single `<TRK>` token segments and tracks an object across frames; introduces the ReasonVOS benchmark.
+  - name: VideoGLaMM
+    title: 'VideoGLaMM: A Large Multimodal Model for Pixel-Level Visual Grounding in Videos'
+    authors: [Shehan Munasinghe, Hanan Gani, Wenqi Zhu, Jiale Cao, Eric Xing, Fahad Shahbaz Khan, Salman Khan]
+    venue: CVPR
+    year: 2025
+    arxiv: '2411.04923'
+    code: https://github.com/mbzuai-oryx/VideoGLaMM
+    summary: Dual spatial-temporal encoders and a spatio-temporal decoder for pixel grounding in video conversations.
+  - name: VRS-HQ
+    title: 'The Devil is in Temporal Token: High Quality Video Reasoning Segmentation'
+    authors: [Sitong Gong, Yunzhi Zhuge, Lu Zhang, Zongxin Yang, Pingping Zhang, Huchuan Lu]
+    venue: CVPR
+    year: 2025
+    arxiv: '2501.08549'
+    code: https://github.com/SitongGong/VRS-HQ
+    summary: Frame-level `<SEG>` and temporal-level `<TAK>` tokens, with token-driven keyframe selection and SAM
+      2 propagation.
+  - name: GLUS
+    title: 'GLUS: Global-Local Reasoning Unified into A Single Large Language Model for Video Segmentation'
+    authors: [Lang Lin, Xueyang Yu, Ziqi Pang, Yu-Xiong Wang]
+    venue: CVPR
+    year: 2025
+    arxiv: '2504.07962'
+    code: https://github.com/GLUS-video/GLUS
+    summary: Unifies global context frames and local query frames in one video segmentation LMM.
+- id: architectures
+  title: LLM-Enhanced Architectures & Strategies
+  section: 9
+  color: '#2563EB'
+  blurb: 'New ways to connect language models and segmenters: unified models, few-shot learning and agents.'
+  papers:
+  - name: SAM
+    title: Segment Anything
+    authors: [Alexander Kirillov, Eric Mintun, Nikhila Ravi, Hanzi Mao, Chloe Rolland, Laura Gustafson, Tete Xiao,
+      Spencer Whitehead, Alexander C. Berg, Wan-Yen Lo, Piotr Dollár, Ross Girshick]
+    venue: ICCV
+    year: 2023
+    arxiv: '2304.02643'
+    code: https://github.com/facebookresearch/segment-anything
+    summary: The promptable segmentation foundation model that many of the methods in this list build on.
+  - name: LLaFS
+    title: 'LLaFS: When Large Language Models Meet Few-Shot Segmentation'
+    authors: [Lanyun Zhu, Tianrun Chen, Deyi Ji, Jieping Ye, Jun Liu]
+    venue: CVPR
+    year: 2024
+    arxiv: '2311.16926'
+    repo_without_code: https://github.com/lanyunzhu99/LLaFS
+    summary: Few-shot segmentation in which the LLM writes the mask as polygon coordinates.
+  - name: LLM-Seg
+    title: 'LLM-Seg: Bridging Image Segmentation and Large Language Model Reasoning'
+    authors: [Junchi Wang, Lei Ke]
+    venue: CVPR Workshops
+    year: 2024
+    arxiv: '2404.08767'
+    code: https://github.com/wangjunchi/LLMSeg
+    summary: Keeps SAM frozen and lets the LLM select among its mask proposals; releases LLM-Seg40K.
+  - name: LaSagnA
+    title: 'LaSagnA: Language-based Segmentation Assistant for Complex Queries'
+    authors: [Cong Wei, Haoxian Tan, Yujie Zhong, Yujiu Yang, Lin Ma]
+    venue: arXiv
+    year: 2024
+    arxiv: '2404.08506'
+    code: https://github.com/congvvc/LaSagnA
+    summary: Handles complex queries that name several categories, including ones absent from the image.
+  - name: OMG-LLaVA
+    title: 'OMG-LLaVA: Bridging Image-level, Object-level, Pixel-level Reasoning and Understanding'
+    authors: [Tao Zhang, Xiangtai Li, Hao Fei, Haobo Yuan, Shengqiong Wu, Shunping Ji, Chen Change Loy, Shuicheng
+        Yan]
+    venue: NeurIPS
+    year: 2024
+    arxiv: '2406.19389'
+    code: https://github.com/lxtGH/OMG-Seg
+    summary: Image-, object- and pixel-level understanding with one encoder, one decoder and one LLM.
+  - name: SAM4MLLM
+    title: 'SAM4MLLM: Enhance Multi-Modal Large Language Model for Referring Expression Segmentation'
+    authors: [Yi-Chia Chen, Wei-Hua Li, Cheng Sun, Yu-Chiang Frank Wang, Chu-Song Chen]
+    venue: ECCV
+    year: 2024
+    arxiv: '2409.10542'
+    code: https://github.com/AI-Application-and-Integration-Lab/SAM4MLLM
+    summary: The LMM finds point prompts for SAM in plain text, with no special tokens or architecture changes.
+  - name: Vitron
+    title: 'Vitron: A Unified Pixel-level Vision LLM for Understanding, Generating, Segmenting, Editing'
+    authors: [Hao Fei, Shengqiong Wu, Hanwang Zhang, Tat-Seng Chua, Shuicheng Yan]
+    venue: NeurIPS
+    year: 2024
+    arxiv: '2412.19806'
+    code: https://github.com/SkyworkAI/Vitron
+    summary: One pixel-level LLM for understanding, generating, segmenting and editing images and video.
+  - name: HyperSeg
+    title: 'HyperSeg: Towards Universal Visual Segmentation with Large Language Model'
+    authors: [Cong Wei, Yujie Zhong, Haoxian Tan, Yong Liu, Zheng Zhao, Jie Hu, Yujiu Yang]
+    venue: CVPR
+    year: 2025
+    arxiv: '2411.17606'
+    code: https://github.com/congvvc/HyperSeg
+    summary: Universal image and video segmentation. The CVPR version is titled "Hybrid Segmentation Assistant with
+      Fine-grained Visual Perceiver".
+  - name: DSV-LFS
+    title: 'DSV-LFS: Unifying LLM-Driven Semantic Cues with Visual Features for Robust Few-Shot Segmentation'
+    authors: [Amin Karimi, Charalambos Poullis]
+    venue: CVPR
+    year: 2025
+    arxiv: '2503.04006'
+    code: https://github.com/aminpdik/DSV-LFS
+    summary: Combines LLM-derived semantic prompts with dense visual matching for few-shot segmentation.
+  - name: SegAgent
+    title: 'SegAgent: Exploring Pixel Understanding Capabilities in MLLMs by Imitating Human Annotator Trajectories'
+    authors: [Muzhi Zhu, Yuzhuo Tian, Hao Chen, Chunluan Zhou, Qingpei Guo, Yang Liu, Ming Yang, Chunhua Shen]
+    venue: CVPR
+    year: 2025
+    arxiv: '2503.08625'
+    code: https://github.com/aim-uofa/SegAgent
+    summary: Treats segmentation as a multi-step decision process in which the LMM clicks like a human annotator.
+pre_llm_baselines:
+- name: MCN
+  title: Multi-task Collaborative Network for Joint Referring Expression Comprehension and Segmentation
+  authors: [Gen Luo, Yiyi Zhou, Xiaoshuai Sun, Liujuan Cao, Chenglin Wu, Cheng Deng, Rongrong Ji]
+  venue: CVPR
+  year: 2020
+  arxiv: '2003.08813'
+  code: https://github.com/luogen1996/MCN
+- name: VLT
+  title: Vision-Language Transformer and Query Generation for Referring Segmentation
+  authors: [Henghui Ding, Chang Liu, Suchen Wang, Xudong Jiang]
+  venue: ICCV
+  year: 2021
+  arxiv: '2108.05565'
+  code: https://github.com/henghuiding/Vision-Language-Transformer
+- name: LAVT
+  title: 'LAVT: Language-Aware Vision Transformer for Referring Image Segmentation'
+  authors: [Zhao Yang, Jiaqi Wang, Yansong Tang, Kai Chen, Hengshuang Zhao, Philip H. S. Torr]
+  venue: CVPR
+  year: 2022
+  arxiv: '2112.02244'
+  code: https://github.com/yz93/LAVT-RIS
+- name: CRIS
+  title: 'CRIS: CLIP-Driven Referring Image Segmentation'
+  authors: [Zhaoqing Wang, Yu Lu, Qiang Li, Xunqiang Tao, Yandong Guo, Mingming Gong, Tongliang Liu]
+  venue: CVPR
+  year: 2022
+  arxiv: '2111.15174'
+  code: https://github.com/DerrickWang005/CRIS.pytorch
+- name: X-Decoder
+  title: Generalized Decoding for Pixel, Image, and Language
+  authors: [Xueyan Zou, Zi-Yi Dou, Jianwei Yang, Zhe Gan, Linjie Li, Chunyuan Li, Xiyang Dai, Harkirat Behl, Jianfeng
+      Wang, Lu Yuan, Nanyun Peng, Lijuan Wang, Yong Jae Lee, Jianfeng Gao]
+  venue: CVPR
+  year: 2023
+  arxiv: '2212.11270'
+  code: https://github.com/microsoft/X-Decoder
+- name: SEEM
+  title: Segment Everything Everywhere All at Once
+  authors: [Xueyan Zou, Jianwei Yang, Hao Zhang, Feng Li, Linjie Li, Jianfeng Wang, Lijuan Wang, Jianfeng Gao, Yong
+      Jae Lee]
+  venue: NeurIPS
+  year: 2023
+  arxiv: '2304.06718'
+  code: https://github.com/UX-Decoder/Segment-Everything-Everywhere-All-At-Once
+datasets:
+- task: Referring expressions
+  items:
+  - name: RefCOCO / RefCOCO+ / RefCOCOg
+    title: Modeling Context in Referring Expressions
+    authors: [Licheng Yu, Patrick Poirson, Shan Yang, Alexander C. Berg, Tamara L. Berg]
+    venue: ECCV
+    year: 2016
+    arxiv: '1608.00272'
+    data: https://github.com/lichengunc/refer
+    key: refcoco
+    summary: COCO images with expressions that each identify one object. RefCOCO+ disallows location words; RefCOCOg
+      expressions are longer.
+  - name: PhraseCut
+    title: 'PhraseCut: Language-based Image Segmentation in the Wild'
+    authors: [Chenyun Wu, Zhe Lin, Scott Cohen, Trung Bui, Subhransu Maji]
+    venue: CVPR
+    year: 2020
+    arxiv: '2008.01187'
+    data: https://github.com/ChenyunWu/PhraseCutDataset
+    summary: Free-form phrases with region masks, built on Visual Genome.
+  - name: Visual Genome
+    title: 'Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations'
+    authors: [Ranjay Krishna, Yuke Zhu, Oliver Groth, Justin Johnson, Kenji Hata, Joshua Kravitz, Stephanie Chen,
+      Yannis Kalantidis, Li-Jia Li, David A. Shamma, Michael S. Bernstein, Fei-Fei Li]
+    venue: IJCV
+    year: 2017
+    arxiv: '1602.07332'
+    data: https://homes.cs.washington.edu/~ranjay/visualgenome/index.html
+    summary: Dense objects, attributes and relationships; the source of PhraseCut.
+- task: Reasoning
+  items:
+  - name: ReasonSeg
+    title: 'LISA: Reasoning Segmentation via Large Language Model'
+    authors: *id001
+    venue: CVPR
+    year: 2024
+    arxiv: '2308.00692'
+    data: https://github.com/dvlab-research/LISA
+    same_as: LISA
+    summary: Implicit queries that need reasoning or world knowledge; released with LISA.
+- task: Video
+  items:
+  - name: YouTube-VOS
+    title: 'YouTube-VOS: A Large-Scale Video Object Segmentation Benchmark'
+    authors: [Ning Xu, Linjie Yang, Yuchen Fan, Dingcheng Yue, Yuchen Liang, Jianchao Yang, Thomas Huang]
+    venue: arXiv
+    year: 2018
+    arxiv: '1809.03327'
+    data: https://youtube-vos.org/
+    summary: Large-scale video object segmentation.
+  - name: Refer-YouTube-VOS
+    title: 'URVOS: Unified Referring Video Object Segmentation Network with a Large-Scale Benchmark'
+    authors: [Seonguk Seo, Joon-Young Lee, Bohyung Han]
+    venue: ECCV
+    year: 2020
+    url: https://youtube-vos.org/dataset/rvos/
+    data: https://youtube-vos.org/dataset/rvos/
+    summary: 'Language expressions for YouTube-VOS: 3,978 videos and about 15k expressions.'
+  - name: ActivityNet
+    title: 'ActivityNet: A Large-Scale Video Benchmark for Human Activity Understanding'
+    authors: [Fabian Caba Heilbron, Victor Escorcia, Bernard Ghanem, Juan Carlos Niebles]
+    venue: CVPR
+    year: 2015
+    url: http://activity-net.org/
+    data: http://activity-net.org/
+    summary: Untrimmed human-activity videos, used as a source for derived benchmarks.
+  - name: EPIC-KITCHENS
+    title: 'The EPIC-KITCHENS Dataset: Collection, Challenges and Baselines'
+    authors: [Dima Damen, Hazel Doughty, Giovanni Maria Farinella, Sanja Fidler, Antonino Furnari, Evangelos Kazakos,
+      Davide Moltisanti, Jonathan Munro, Toby Perrett, Will Price, Michael Wray]
+    venue: TPAMI
+    year: 2020
+    arxiv: '2005.00343'
+    data: https://epic-kitchens.github.io/
+    summary: Egocentric kitchen activity.
+  - name: ViCaS
+    title: 'ViCaS: A Dataset for Combining Holistic and Pixel-level Video Understanding using Captions with Grounded
+      Segmentation'
+    authors: [Ali Athar, Xueqing Deng, Liang-Chieh Chen]
+    venue: CVPR
+    year: 2025
+    arxiv: '2412.09754'
+    data: https://github.com/Ali2500/ViCaS
+    summary: Video captions with phrase-grounded masks, for holistic and pixel-level understanding.
+- task: General segmentation
+  items:
+  - name: PASCAL VOC
+    title: The PASCAL Visual Object Classes (VOC) Challenge
+    authors: [Mark Everingham, Luc Van Gool, Christopher K. I. Williams, John Winn, Andrew Zisserman]
+    venue: IJCV
+    year: 2010
+    url: http://host.robots.ox.ac.uk/pascal/VOC/
+    data: http://host.robots.ox.ac.uk/pascal/VOC/
+    summary: 20 object classes; a standard zero-shot and few-shot test bed.
+  - name: MS COCO
+    title: 'Microsoft COCO: Common Objects in Context'
+    authors: [Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro Perona,
+      Deva Ramanan, C. Lawrence Zitnick, Piotr Dollár]
+    venue: ECCV
+    year: 2014
+    arxiv: '1405.0312'
+    data: https://cocodataset.org/
+    summary: Instance masks for common objects in context.
+  - name: ADE20K
+    title: Scene Parsing through ADE20K Dataset
+    authors: [Bolei Zhou, Hang Zhao, Xavier Puig, Sanja Fidler, Adela Barriuso, Antonio Torralba]
+    venue: CVPR
+    year: 2017
+    arxiv: '1608.05442'
+    data: https://groups.csail.mit.edu/vision/datasets/ADE20K/
+    summary: Densely labelled scenes with a large vocabulary.
+  - name: Cityscapes
+    title: The Cityscapes Dataset for Semantic Urban Scene Understanding
+    authors: [Marius Cordts, Mohamed Omran, Sebastian Ramos, Timo Rehfeld, Markus Enzweiler, Rodrigo Benenson, Uwe
+        Franke, Stefan Roth, Bernt Schiele]
+    venue: CVPR
+    year: 2016
+    arxiv: '1604.01685'
+    data: https://www.cityscapes-dataset.com/
+    summary: Urban street scenes with fine pixel labels.
+background:
+- group: Segmentation foundations
+  items:
+  - name: FCN
+    title: Fully Convolutional Networks for Semantic Segmentation
+    authors: [Jonathan Long, Evan Shelhamer, Trevor Darrell]
+    venue: CVPR
+    year: 2015
+    arxiv: '1411.4038'
+  - name: U-Net
+    title: 'U-Net: Convolutional Networks for Biomedical Image Segmentation'
+    authors: [Olaf Ronneberger, Philipp Fischer, Thomas Brox]
+    venue: MICCAI
+    year: 2015
+    arxiv: '1505.04597'
+  - name: DeepLab
+    title: 'DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected
+      CRFs'
+    authors: [Liang-Chieh Chen, George Papandreou, Iasonas Kokkinos, Kevin Murphy, Alan L. Yuille]
+    venue: TPAMI
+    year: 2017
+    arxiv: '1606.00915'
+  - name: Mask R-CNN
+    title: Mask R-CNN
+    authors: [Kaiming He, Georgia Gkioxari, Piotr Dollár, Ross Girshick]
+    venue: ICCV
+    year: 2017
+    arxiv: '1703.06870'
+  - name: Panoptic Segmentation
+    title: Panoptic Segmentation
+    authors: [Alexander Kirillov, Kaiming He, Ross Girshick, Carsten Rother, Piotr Dollár]
+    venue: CVPR
+    year: 2019
+    arxiv: '1801.00868'
+- group: Vision-language and language models
+  items:
+  - name: Transformer
+    title: Attention Is All You Need
+    authors: [Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser,
+      Illia Polosukhin]
+    venue: NeurIPS
+    year: 2017
+    arxiv: '1706.03762'
+  - name: CLIP
+    title: Learning Transferable Visual Models From Natural Language Supervision
+    authors: [Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry,
+      Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, Ilya Sutskever]
+    venue: ICML
+    year: 2021
+    arxiv: '2103.00020'
+  - name: ALIGN
+    title: Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision
+    authors: [Chao Jia, Yinfei Yang, Ye Xia, Yi-Ting Chen, Zarana Parekh, Hieu Pham, Quoc V. Le, Yunhsuan Sung,
+      Zhen Li, Tom Duerig]
+    venue: ICML
+    year: 2021
+    arxiv: '2102.05918'
+  - name: BLIP
+    title: 'BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation'
+    authors: [Junnan Li, Dongxu Li, Caiming Xiong, Steven Hoi]
+    venue: ICML
+    year: 2022
+    arxiv: '2201.12086'
+  - name: LLaVA
+    title: Visual Instruction Tuning
+    authors: [Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee]
+    venue: NeurIPS
+    year: 2023
+    arxiv: '2304.08485'
+  - name: LLaVA-1.5
+    title: Improved Baselines with Visual Instruction Tuning
+    authors: [Haotian Liu, Chunyuan Li, Yuheng Li, Yong Jae Lee]
+    venue: CVPR
+    year: 2024
+    arxiv: '2310.03744'
+  - name: LLaVA-NeXT
+    title: 'LLaVA-NeXT: Improved reasoning, OCR, and world knowledge'
+    authors: [Haotian Liu, Chunyuan Li, Yuheng Li, Bo Li, Yuanhan Zhang, Sheng Shen, Yong Jae Lee]
+    venue: Blog
+    year: 2024
+    url: https://llava-vl.github.io/blog/2024-01-30-llava-next/
+  - name: Vicuna
+    title: 'Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality'
+    authors: [Wei-Lin Chiang, Zhuohan Li, Zi Lin, Ying Sheng, Zhanghao Wu, Hao Zhang, Lianmin Zheng, Siyuan Zhuang,
+      Yonghao Zhuang, Joseph E. Gonzalez, Ion Stoica, Eric P. Xing]
+    venue: Blog
+    year: 2023
+    url: https://lmsys.org/blog/2023-03-30-vicuna/
+  - name: Phi-1.5
+    title: 'Textbooks Are All You Need II: phi-1.5 technical report'
+    authors: [Yuanzhi Li, Sébastien Bubeck, Ronen Eldan, Allie Del Giorno, Suriya Gunasekar, Yin Tat Lee]
+    venue: arXiv
+    year: 2023
+    arxiv: '2309.05463'
+  - name: Qwen-VL
+    title: 'Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond'
+    authors: [Jinze Bai, Shuai Bai, Shusheng Yang, Shijie Wang, Sinan Tan, Peng Wang, Junyang Lin, Chang Zhou, Jingren
+        Zhou]
+    venue: arXiv
+    year: 2023
+    arxiv: '2308.12966'
+  - name: Chat-UniVi
+    title: 'Chat-UniVi: Unified Visual Representation Empowers Large Language Models with Image and Video Understanding'
+    authors: [Peng Jin, Ryuichi Takanobu, Wancai Zhang, Xiaochun Cao, Li Yuan]
+    venue: CVPR
+    year: 2024
+    arxiv: '2311.08046'
+  - name: InternLM2
+    title: InternLM2 Technical Report
+    authors: [Zheng Cai, Maosong Cao, Haojiong Chen, Kai Chen, Keyu Chen, Xin Chen, Xun Chen, Zehui Chen, Zhi Chen,
+      Pei Chu, others]
+    venue: arXiv
+    year: 2024
+    arxiv: '2403.17297'
+  - name: Mipha
+    title: 'Mipha: A Comprehensive Overhaul of Multimodal Assistant with Small Language Models'
+    authors: [Minjie Zhu, Yichen Zhu, Xin Liu, Ning Liu, Zhiyuan Xu, Chaomin Shen, Yaxin Peng, Zhicai Ou, Feifei
+        Feng, Jian Tang]
+    venue: arXiv
+    year: 2024
+    arxiv: '2403.06199'
+  - name: Qwen2.5-VL
+    title: Qwen2.5-VL Technical Report
+    authors: [Shuai Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, Sibo Song, Kai Dang, Peng Wang, Shijie
+        Wang, Jun Tang, others]
+    venue: arXiv
+    year: 2025
+    arxiv: '2502.13923'
+- group: Related surveys
+  items:
+  - name: LLM survey
+    title: A Survey of Large Language Models
+    authors: [Wayne Xin Zhao, Kun Zhou, Junyi Li, Tianyi Tang, Xiaolei Wang, Yupeng Hou, Yingqian Min, Beichen Zhang,
+      Junjie Zhang, Zican Dong, others]
+    venue: arXiv
+    year: 2023
+    arxiv: '2303.18223'
+  - name: In-context learning survey
+    title: A Survey on In-context Learning
+    authors: [Qingxiu Dong, Lei Li, Damai Dai, Ce Zheng, Jingyuan Ma, Rui Li, Heming Xia, Jingjing Xu, Zhiyong Wu,
+      Tianyu Liu, Baobao Chang, Xu Sun, Lei Li, Zhifang Sui]
+    venue: EMNLP
+    year: 2024
+    arxiv: '2301.00234'
+  - name: Multimodal LLM survey
+    title: A Survey on Multimodal Large Language Models
+    authors: [Shukang Yin, Chaoyou Fu, Sirui Zhao, Ke Li, Xing Sun, Tong Xu, Enhong Chen]
+    venue: National Science Review
+    year: 2024
+    arxiv: '2306.13549'
+  - name: VLMs for vision tasks survey
+    title: 'Vision-Language Models for Vision Tasks: A Survey'
+    authors: [Jingyi Zhang, Jiaxing Huang, Sheng Jin, Shijian Lu]
+    venue: TPAMI
+    year: 2024
+    arxiv: '2304.00685'

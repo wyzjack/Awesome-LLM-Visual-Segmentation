@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "segmetrics-llm"
+version = "0.1.0"
+description = "Metrics for language-guided segmentation, from the ACL 2026 survey From Words to Pixels"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pyyaml"]
+
+[project.urls]
+Paper = "https://aclanthology.org/2026.acl-long.2155/"
+
+[tool.setuptools]
+packages = ["segmetrics"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
