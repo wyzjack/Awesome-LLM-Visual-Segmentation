@@ -1,0 +1,16 @@
+method,base_model,refcoco_val,refcoco_testA,refcoco_testB,refcoco+_val,refcoco+_testA,refcoco+_testB,refcocog_val,refcocog_test,source,note
+LISA,LLaVA (v1),74.9,79.1,72.3,65.1,70.8,58.1,67.9,70.6,arXiv:2308.00692,
+PixelLM,LLaVA,73.0,76.5,68.2,66.3,71.7,58.3,69.3,70.5,arXiv:2312.02228,
+GROUNDHOG,LLaVA-1.5,78.5,79.9,75.7,70.5,75.0,64.9,74.1,74.6,arXiv:2402.16846,
+GLaMM,Vicuna,79.5,83.2,76.9,72.6,78.7,64.6,74.2,74.9,arXiv:2311.03356,
+VISA,Chat-UniVi,72.4,75.5,68.1,59.8,64.8,53.1,65.5,66.4,arXiv:2407.11325,
+CoReS,LLaVA,76.0,78.6,72.5,65.1,70.0,58.6,69.0,70.7,arXiv:2404.05673,
+SAM4MLLM,LLaVA-1.6,79.8,82.7,74.7,74.6,80.0,67.2,75.5,76.4,arXiv:2409.10542,
+OMG-LLaVA,InternLM2,77.2,79.8,74.1,68.7,73.0,61.6,71.7,71.9,arXiv:2406.19389,
+PSALM,Phi-1.5,83.6,84.7,81.6,72.9,75.5,70.1,73.8,74.4,arXiv:2403.14598,
+READ,LLaVA-1.5,78.1,80.2,73.2,68.4,73.7,60.4,70.1,71.4,arXiv:2412.17741,
+SegAgent,Qwen-VL,79.7,81.4,76.6,72.5,75.8,66.9,75.1,75.2,arXiv:2503.08625,
+HyperSeg,Mipha,84.8,85.7,83.4,79.0,83.5,75.2,79.4,78.9,arXiv:2411.17606,
+Seg-Zero,Qwen2.5-VL,,80.3,,,76.2,,,72.6,arXiv:2503.06520,zero-shot
+VisionReasoner,Qwen2.5-VL,,78.9,,,74.9,,,71.3,arXiv:2505.12081,gIoU rather than cIoU
+POPEN,LLaVA,79.3,82.0,74.1,73.1,77.0,65.1,75.4,75.6,arXiv:2504.00640,

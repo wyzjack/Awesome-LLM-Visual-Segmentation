@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1172 566" width="1172" height="566" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Taxonomy of LLM-based visual segmentation methods">
+<rect width="1172" height="566" rx="16" fill="#F8FAFC"/>
+<text x="586.0" y="46" text-anchor="middle" font-size="26" font-weight="700" fill="#0F172A">From Words to Pixels: LLMs in Visual Segmentation</text>
+<text x="586.0" y="76" text-anchor="middle" font-size="15" fill="#475569">37 methods in five families, following the taxonomy of the ACL 2026 survey</text>
+<rect x="24" y="104" width="212" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<path d="M24 176V116a12 12 0 0 1 12 -12H224a12 12 0 0 1 12 12V176Z" fill="#4F46E5"/>
+<text x="130.0" y="146" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">Reasoning Segmentation</text>
+<rect x="36" y="190" width="188" height="28" rx="7" fill="#4F46E5" fill-opacity="0.08"/>
+<text x="48" y="209" font-size="14" font-weight="600" fill="#0F172A">LISA</text>
+<text x="212" y="209" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="36" y="224" width="188" height="28" rx="7" fill="#4F46E5" fill-opacity="0.08"/>
+<text x="48" y="243" font-size="14" font-weight="600" fill="#0F172A">LISA++</text>
+<text x="212" y="243" text-anchor="end" font-size="12" fill="#64748B">2023</text>
+<rect x="36" y="258" width="188" height="28" rx="7" fill="#4F46E5" fill-opacity="0.08"/>
+<text x="48" y="277" font-size="14" font-weight="600" fill="#0F172A">SESAME</text>
+<text x="212" y="277" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="36" y="292" width="188" height="28" rx="7" fill="#4F46E5" fill-opacity="0.08"/>
+<text x="48" y="311" font-size="14" font-weight="600" fill="#0F172A">CoReS</text>
+<text x="212" y="311" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="36" y="326" width="188" height="28" rx="7" fill="#4F46E5" fill-opacity="0.08"/>
+<text x="48" y="345" font-size="14" font-weight="600" fill="#0F172A">READ</text>
+<text x="212" y="345" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="36" y="360" width="188" height="28" rx="7" fill="#4F46E5" fill-opacity="0.08"/>
+<text x="48" y="379" font-size="14" font-weight="600" fill="#0F172A">POPEN</text>
+<text x="212" y="379" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="36" y="394" width="188" height="28" rx="7" fill="#4F46E5" fill-opacity="0.08"/>
+<text x="48" y="413" font-size="14" font-weight="600" fill="#0F172A">Seg-Zero</text>
+<text x="212" y="413" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="36" y="428" width="188" height="28" rx="7" fill="#4F46E5" fill-opacity="0.08"/>
+<text x="48" y="447" font-size="14" font-weight="600" fill="#0F172A">VisionReasoner</text>
+<text x="212" y="447" text-anchor="end" font-size="12" fill="#64748B">2026</text>
+<rect x="252" y="104" width="212" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<path d="M252 176V116a12 12 0 0 1 12 -12H452a12 12 0 0 1 12 12V176Z" fill="#0D9488"/>
+<text x="358.0" y="146" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">Pixel Grounding &amp; RES</text>
+<rect x="264" y="190" width="188" height="28" rx="7" fill="#0D9488" fill-opacity="0.08"/>
+<text x="276" y="209" font-size="14" font-weight="600" fill="#0F172A">GRES</text>
+<text x="440" y="209" text-anchor="end" font-size="12" fill="#64748B">2023</text>
+<rect x="264" y="224" width="188" height="28" rx="7" fill="#0D9488" fill-opacity="0.08"/>
+<text x="276" y="243" font-size="14" font-weight="600" fill="#0F172A">RISCLIP</text>
+<text x="440" y="243" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="264" y="258" width="188" height="28" rx="7" fill="#0D9488" fill-opacity="0.08"/>
+<text x="276" y="277" font-size="14" font-weight="600" fill="#0F172A">TAS</text>
+<text x="440" y="277" text-anchor="end" font-size="12" fill="#64748B">2023</text>
+<rect x="264" y="292" width="188" height="28" rx="7" fill="#0D9488" fill-opacity="0.08"/>
+<text x="276" y="311" font-size="14" font-weight="600" fill="#0F172A">JMCELN</text>
+<text x="440" y="311" text-anchor="end" font-size="12" fill="#64748B">2023</text>
+<rect x="264" y="326" width="188" height="28" rx="7" fill="#0D9488" fill-opacity="0.08"/>
+<text x="276" y="345" font-size="14" font-weight="600" fill="#0F172A">GLaMM</text>
+<text x="440" y="345" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="264" y="360" width="188" height="28" rx="7" fill="#0D9488" fill-opacity="0.08"/>
+<text x="276" y="379" font-size="14" font-weight="600" fill="#0F172A">PixelLM</text>
+<text x="440" y="379" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="264" y="394" width="188" height="28" rx="7" fill="#0D9488" fill-opacity="0.08"/>
+<text x="276" y="413" font-size="14" font-weight="600" fill="#0F172A">GROUNDHOG</text>
+<text x="440" y="413" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="264" y="428" width="188" height="28" rx="7" fill="#0D9488" fill-opacity="0.08"/>
+<text x="276" y="447" font-size="14" font-weight="600" fill="#0F172A">PSALM</text>
+<text x="440" y="447" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="480" y="104" width="212" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<path d="M480 176V116a12 12 0 0 1 12 -12H680a12 12 0 0 1 12 12V176Z" fill="#D97706"/>
+<text x="586.0" y="136" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">Open-Vocabulary</text>
+<text x="586.0" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">Segmentation</text>
+<rect x="492" y="190" width="188" height="28" rx="7" fill="#D97706" fill-opacity="0.08"/>
+<text x="504" y="209" font-size="14" font-weight="600" fill="#0F172A">OVSeg</text>
+<text x="668" y="209" text-anchor="end" font-size="12" fill="#64748B">2023</text>
+<rect x="492" y="224" width="188" height="28" rx="7" fill="#D97706" fill-opacity="0.08"/>
+<text x="504" y="243" font-size="14" font-weight="600" fill="#0F172A">SegPrompt</text>
+<text x="668" y="243" text-anchor="end" font-size="12" fill="#64748B">2023</text>
+<rect x="492" y="258" width="188" height="28" rx="7" fill="#D97706" fill-opacity="0.08"/>
+<text x="504" y="277" font-size="14" font-weight="600" fill="#0F172A">RPN</text>
+<text x="668" y="277" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="492" y="292" width="188" height="28" rx="7" fill="#D97706" fill-opacity="0.08"/>
+<text x="504" y="311" font-size="14" font-weight="600" fill="#0F172A">MFuser</text>
+<text x="668" y="311" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="492" y="326" width="188" height="28" rx="7" fill="#D97706" fill-opacity="0.08"/>
+<text x="504" y="345" font-size="14" font-weight="600" fill="#0F172A">SemiDAViL</text>
+<text x="668" y="345" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="708" y="104" width="212" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<path d="M708 176V116a12 12 0 0 1 12 -12H908a12 12 0 0 1 12 12V176Z" fill="#DB2777"/>
+<text x="814.0" y="136" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">Video Segmentation</text>
+<text x="814.0" y="156" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">with LLMs</text>
+<rect x="720" y="190" width="188" height="28" rx="7" fill="#DB2777" fill-opacity="0.08"/>
+<text x="732" y="209" font-size="14" font-weight="600" fill="#0F172A">VISA</text>
+<text x="896" y="209" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="720" y="224" width="188" height="28" rx="7" fill="#DB2777" fill-opacity="0.08"/>
+<text x="732" y="243" font-size="14" font-weight="600" fill="#0F172A">ViLLa</text>
+<text x="896" y="243" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="720" y="258" width="188" height="28" rx="7" fill="#DB2777" fill-opacity="0.08"/>
+<text x="732" y="277" font-size="14" font-weight="600" fill="#0F172A">VideoLISA</text>
+<text x="896" y="277" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="720" y="292" width="188" height="28" rx="7" fill="#DB2777" fill-opacity="0.08"/>
+<text x="732" y="311" font-size="14" font-weight="600" fill="#0F172A">VideoGLaMM</text>
+<text x="896" y="311" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="720" y="326" width="188" height="28" rx="7" fill="#DB2777" fill-opacity="0.08"/>
+<text x="732" y="345" font-size="14" font-weight="600" fill="#0F172A">VRS-HQ</text>
+<text x="896" y="345" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="720" y="360" width="188" height="28" rx="7" fill="#DB2777" fill-opacity="0.08"/>
+<text x="732" y="379" font-size="14" font-weight="600" fill="#0F172A">GLUS</text>
+<text x="896" y="379" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="936" y="104" width="212" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<path d="M936 176V116a12 12 0 0 1 12 -12H1136a12 12 0 0 1 12 12V176Z" fill="#2563EB"/>
+<text x="1042.0" y="126" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">LLM-Enhanced</text>
+<text x="1042.0" y="146" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">Architectures &amp;</text>
+<text x="1042.0" y="166" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">Strategies</text>
+<rect x="948" y="190" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="209" font-size="14" font-weight="600" fill="#0F172A">SAM</text>
+<text x="1124" y="209" text-anchor="end" font-size="12" fill="#64748B">2023</text>
+<rect x="948" y="224" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="243" font-size="14" font-weight="600" fill="#0F172A">LLaFS</text>
+<text x="1124" y="243" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="948" y="258" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="277" font-size="14" font-weight="600" fill="#0F172A">LLM-Seg</text>
+<text x="1124" y="277" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="948" y="292" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="311" font-size="14" font-weight="600" fill="#0F172A">LaSagnA</text>
+<text x="1124" y="311" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="948" y="326" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="345" font-size="14" font-weight="600" fill="#0F172A">OMG-LLaVA</text>
+<text x="1124" y="345" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="948" y="360" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="379" font-size="14" font-weight="600" fill="#0F172A">SAM4MLLM</text>
+<text x="1124" y="379" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="948" y="394" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="413" font-size="14" font-weight="600" fill="#0F172A">Vitron</text>
+<text x="1124" y="413" text-anchor="end" font-size="12" fill="#64748B">2024</text>
+<rect x="948" y="428" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="447" font-size="14" font-weight="600" fill="#0F172A">HyperSeg</text>
+<text x="1124" y="447" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="948" y="462" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="481" font-size="14" font-weight="600" fill="#0F172A">DSV-LFS</text>
+<text x="1124" y="481" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+<rect x="948" y="496" width="188" height="28" rx="7" fill="#2563EB" fill-opacity="0.08"/>
+<text x="960" y="515" font-size="14" font-weight="600" fill="#0F172A">SegAgent</text>
+<text x="1124" y="515" text-anchor="end" font-size="12" fill="#64748B">2025</text>
+</svg>
